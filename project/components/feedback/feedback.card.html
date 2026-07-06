@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" viewport="700x400" name="Feedback" -->
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<div id="app" style="background:var(--surface-app);padding:20px;box-sizing:border-box"></div>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+  const { Badge, Toast, Tooltip, Dialog } = window.FarmRPGTrackerDS;
+  function Demo() {
+    const [open, setOpen] = React.useState(false);
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 16, fontFamily: 'var(--font-body)' }}>
+        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <Badge tone="success">Fulfilled</Badge>
+          <Badge tone="deficit">Missing 4</Badge>
+          <Badge tone="active">Active</Badge>
+          <Badge tone="locked">Future need</Badge>
+          <Badge tone="info">Info</Badge>
+          <Badge tone="neutral">Neutral</Badge>
+        </div>
+        <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+          <Toast tone="success" message="Inventory synced" />
+          <Toast tone="error" message="Sync failed" />
+        </div>
+        <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
+          <Tooltip label="Needed by 3 upcoming quests"><Badge tone="locked">Hover me</Badge></Tooltip>
+          <button onClick={() => setOpen(true)} style={{ background: 'var(--accent-blue)', border: 'none', borderRadius: 8, padding: '8px 14px', color: 'var(--slate-950)', fontWeight: 600, cursor: 'pointer' }}>Open dialog</button>
+        </div>
+        <Dialog open={open} title="Delete quest?" onClose={() => setOpen(false)}
+          footer={<button onClick={() => setOpen(false)} style={{ background: 'var(--accent-red-bg)', color: 'var(--accent-red)', border: '1px solid var(--accent-red-border)', borderRadius: 8, padding: '6px 14px', cursor: 'pointer' }}>Delete</button>}>
+          This removes it from Active Quests.
+        </Dialog>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('app')).render(<Demo />);
+</script>

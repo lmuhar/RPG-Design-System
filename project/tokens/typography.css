@@ -1,0 +1,27 @@
+:root {
+  /* Space Grotesk: display/headings — a slightly technical, geometric grotesk
+     that fits a tracker/dev tool without tipping into overused defaults.
+     Public Sans: body — clean, neutral, highly legible at small sizes.
+     JetBrains Mono: quest IDs, item counts, numeric data — anything tabular. */
+  --font-display: "Space Grotesk", "Public Sans", system-ui, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 38px;
+
+  --leading-tight: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}

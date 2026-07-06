@@ -1,0 +1,25 @@
+<!-- @dsCard group="Components" viewport="700x260" name="Data" -->
+<link rel="stylesheet" href="../../styles.css">
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<div id="app" style="background:var(--surface-app);padding:20px;box-sizing:border-box"></div>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+  const { Card, ProgressBar } = window.FarmRPGTrackerDS;
+  function Demo() {
+    return (
+      <div style={{ display: 'flex', gap: 16, fontFamily: 'var(--font-body)' }}>
+        <Card>
+          <div style={{ color: 'var(--text-primary)', fontWeight: 600, marginBottom: 10 }}>Golden Wheat</div>
+          <ProgressBar value={3} max={8} tone="deficit" />
+        </Card>
+        <Card interactive>
+          <div style={{ color: 'var(--text-primary)', fontWeight: 600, marginBottom: 10 }}>Refined Sugar</div>
+          <ProgressBar value={4} max={4} tone="success" />
+        </Card>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById('app')).render(<Demo />);
+</script>

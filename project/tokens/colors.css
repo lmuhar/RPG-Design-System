@@ -1,0 +1,62 @@
+:root {
+  /* ---- Base neutral scale (cool slate, matches #0f172a app background) ---- */
+  --slate-950: oklch(0.15 0.019 258);
+  --slate-900: oklch(0.19 0.022 258); /* app background ≈ #0f172a */
+  --slate-850: oklch(0.22 0.022 258);
+  --slate-800: oklch(0.25 0.022 258); /* card / elevated surface */
+  --slate-750: oklch(0.28 0.021 258);
+  --slate-700: oklch(0.32 0.020 258); /* hover surface, strong border */
+  --slate-600: oklch(0.40 0.019 258);
+  --slate-500: oklch(0.50 0.017 258);
+  --slate-400: oklch(0.62 0.015 258);
+  --slate-300: oklch(0.74 0.013 258);
+  --slate-200: oklch(0.85 0.010 258);
+  --slate-100: oklch(0.93 0.007 258);
+
+  /* ---- Semantic surfaces ---- */
+  --surface-app: var(--slate-900);
+  --surface-card: var(--slate-800);
+  --surface-card-hover: var(--slate-750);
+  --surface-inset: var(--slate-950);
+  --surface-overlay: oklch(0.15 0.019 258 / 0.72);
+
+  /* ---- Semantic text ---- */
+  --text-primary: var(--slate-100);
+  --text-secondary: var(--slate-300);
+  --text-muted: var(--slate-500);
+  --text-disabled: var(--slate-600);
+
+  /* ---- Borders ---- */
+  --border-subtle: var(--slate-750);
+  --border-default: var(--slate-700);
+  --border-strong: var(--slate-600);
+
+  /* ---- Functional accents (fixed meanings — do not repurpose) ----
+     All tuned to the same L≈0.72 / C≈0.16-0.17 band so they read with
+     equal weight on the dark surface; hue is what carries meaning. */
+  --accent-green: oklch(0.72 0.17 152);    /* success / fulfilled */
+  --accent-green-bg: oklch(0.72 0.17 152 / 0.14);
+  --accent-green-border: oklch(0.72 0.17 152 / 0.35);
+
+  --accent-orange: oklch(0.72 0.17 55);    /* deficit / missing */
+  --accent-orange-bg: oklch(0.72 0.17 55 / 0.14);
+  --accent-orange-border: oklch(0.72 0.17 55 / 0.35);
+
+  --accent-yellow: oklch(0.80 0.16 95);    /* active count */
+  --accent-yellow-bg: oklch(0.80 0.16 95 / 0.14);
+  --accent-yellow-border: oklch(0.80 0.16 95 / 0.35);
+
+  --accent-purple: oklch(0.72 0.17 300);   /* future need / locked */
+  --accent-purple-bg: oklch(0.72 0.17 300 / 0.14);
+  --accent-purple-border: oklch(0.72 0.17 300 / 0.35);
+
+  --accent-blue: oklch(0.72 0.15 230);     /* primary action / info / links */
+  --accent-blue-bg: oklch(0.72 0.15 230 / 0.14);
+  --accent-blue-border: oklch(0.72 0.15 230 / 0.35);
+
+  --accent-red: oklch(0.66 0.19 25);       /* destructive */
+  --accent-red-bg: oklch(0.66 0.19 25 / 0.14);
+  --accent-red-border: oklch(0.66 0.19 25 / 0.35);
+
+  --focus-ring: oklch(0.72 0.15 230 / 0.55);
+}
